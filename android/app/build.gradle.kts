@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.manish.frameverse_3d"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
